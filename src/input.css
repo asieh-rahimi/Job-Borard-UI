@@ -1,0 +1,319 @@
+@import "tailwindcss";
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* HEADER */
+
+@layer components {
+
+    header {
+        
+            @apply sticky z-50 top-0 w-full bg-[#0d4444] text-white shadow-md
+        }
+
+    nav {
+        @apply max-w-7xl mx-auto h-16  py-4  flex justify-between items-center px-4 md:px-8 
+         }
+
+         .logo {
+            @apply w-[40px] md:w-[55px] rounded-2xl
+         }
+
+         .ulist {
+            @apply hidden  md:flex justify-center gap-6 w-full whitespace-nowrap
+         }
+
+         .ulist a {
+            @apply hover:underline
+         }
+
+
+         .hamburger {
+    @apply text-white md:hidden
+}
+
+/* MOBILE MENU*/
+.mobileMenu {
+    @apply hidden absolute top-full left-0 w-full bg-[#0d4444] 
+           flex-col gap-4 px-8 py-4 shadow-md
+}
+
+.mobileMenu.open {
+    @apply flex
+}
+
+.mobileMenu a {
+    @apply text-white text-base hover:text-gray-300
+}  
+
+         .DarkLight {
+            @apply w-auto md:w-32 flex justify-end
+         }
+
+         .BDarkLight {
+            @apply text-white hover:text-gray-300 text-2xl
+         }
+}
+
+
+
+
+
+/* HERO + SEARCH */
+@layer components {
+
+    .hero {
+        @apply relative w-full overflow-hidden
+               h-72 md:h-96 lg:h-[520px]
+    }
+
+    .heroMedia {
+        @apply absolute inset-0 w-full h-full object-cover
+    }
+
+    .heroOverlay {
+        @apply absolute inset-0 flex flex-col items-center justify-center
+               bg-black/50 text-white text-center px-4 gap-4
+    }
+
+    .heroTitle {
+        @apply text-2xl md:text-4xl lg:text-5xl font-bold
+    }
+
+    .heroSubtitle {
+        @apply text-sm md:text-base text-gray-200 max-w-xl
+    }
+
+    .heroSearch {
+        @apply flex flex-col md:flex-row gap-2 mt-2
+               w-full max-w-2xl
+    }
+
+    .heroSearchInput {
+        @apply flex-1 px-4 h-11 md:h-12 rounded-lg text-sm text-black
+               bg-white border border-gray-300 outline-none
+               focus:border-[#0d4444]
+    }
+
+    .heroSearchBtn {
+        @apply px-6 h-11 md:h-12 rounded-lg text-sm font-semibold
+               bg-[#124e47] text-white
+               hover:bg-[#2b7068] transition-colors
+               whitespace-nowrap
+    }
+}
+
+
+
+
+/* BOXES 1*/
+@layer components {
+
+    .boxes {
+        @apply gap-6 max-w-7xl px-4 flex flex-col md:flex-row items-start mx-auto my-2
+    }
+/* FILTER */
+    aside {
+        @apply bg-white shadow-2xl  w-full md:w-64 shrink-0 h-fit md:sticky  md:top-24 rounded-xl p-4 
+    }
+
+    .filter {
+        @apply flex justify-between items-center  mb-6 pb-4 border-b-2 border-gray-200
+    }
+    .fh3 {
+        @apply text-black font-bold text-base
+    }
+    .btnfilter {
+        @apply text-sm text-red-400 bg-red-100 border rounded-md px-2 py-0.5 hover:underline
+    }
+
+/* SALERY */
+    .divBox {
+        @apply  mb-6  p-2 border-b-2 border-gray-100 
+    }
+    .h3Div {
+        @apply text-base font-semibold mb-3 
+    }
+
+    .saleryDiv {
+        @apply flex gap-2
+    }
+
+    .saleryInput {
+        @apply w-full min-w-0 p-1  border border-gray-400 rounded-lg text-sm outline-none focus:border-[#0d4444]
+    } 
+
+    /* WORKING TYPE*/
+
+    label {
+        @apply flex items-center gap-2 mb-1 cursor-pointer
+
+    }
+
+    label,input {
+        @apply accent-[#0d4444]
+    }
+
+    .exper {
+        @apply text-base
+    }
+    
+}
+
+
+/*  min */
+
+@layer components {
+
+    .mainKard {
+        @apply  shadow-2xl flex-1 flex flex-col gap-4 pb-6 hover:shadow-gray-400 
+    }
+
+    .mainDiv {
+        @apply  bg-white   shadow-sm p-5  rounded-xl border border-gray-300  hover:shadow-md transition-all duration-300 flex flex-col gap-4
+    }
+
+    .leftDiv {
+        @apply flex items-start gap-4
+    }
+
+    .logoKard {
+        @apply  size-14 rounded-lg object-cover border border-black hover:shadow-2xl
+    }
+
+    .div1 {
+        @apply  flex flex-col gap-2 flex-1
+    }
+
+    .taskDiv {
+        @apply flex items-center  gap-2 flex-wrap
+    }
+
+    .taskName {
+        @apply  text-black text-lg md:text-xl font-bold
+    }
+
+    .limit {
+        @apply border-gray-400 rounded-2xl px-2 py-0.5 bg-gray-200 text-xs md:text-sm whitespace-nowrap
+    }
+
+    .salary {
+        @apply text-[#0d4444] md:text-2xl  mb-3 md:mb-5
+    }
+
+    .month {
+        @apply text-xs  text-gray-400
+    }
+
+    .skillDiv {
+        @apply text-xs text-gray-700 mt-3 md:mt-5 flex flex-wrap gap-1 
+    }
+
+    .skill {
+        @apply inline-block  text-black text-xs px-3 py-1 rounded-md bg-gray-200
+    }
+
+    .timeDiv {
+        @apply flex flex-wrap gap-1 mt-2 
+    }
+
+    .time {
+        @apply  text-base font-semibold mb-3 
+    }
+
+    .div2 {
+        @apply flex flex-col items-end justify-between h-auto md:h-[150px] gap-2
+    }
+
+    .save {
+        @apply h-7 w-7 text-[#0d4444] mt-3
+    }
+
+    .saveBtn.saved .save {
+        @apply fill-[#0d4444] text-[#0d4444]
+    }
+
+    .apply {
+        @apply bg-[#124e47] text-white px-4 py-1  rounded hover:bg-[#2b7068] transition-colors text-base
+    }
+
+}
+
+
+
+
+
+
+
+
+/* FOOTER */
+@layer components {
+
+    .footer {
+        @apply w-full bg-[#0d4444] text-white mt-12
+    }
+
+    .footerInner {
+        @apply max-w-7xl mx-auto px-4 md:px-8 py-10
+               grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8
+    }
+
+    .footerCol {
+        @apply flex flex-col gap-3
+    }
+
+    .footerLogo {
+        @apply text-2xl font-bold text-white w-[55px] md:w-[85px] rounded-2xl
+    }
+
+    .footerTitle {
+        @apply text-base font-semibold text-white mb-1
+    }
+
+    .footerText {
+        @apply text-sm text-gray-300 leading-relaxed
+    }
+
+    .footerList {
+        @apply flex flex-col gap-2
+    }
+
+    .footerList a {
+        @apply text-sm text-gray-300 hover:text-white transition-colors
+    }
+
+    .footerForm {
+        @apply flex flex-col sm:flex-row gap-2 mt-1
+    }
+
+    .footerInput {
+        @apply w-full px-3 py-2 rounded-md text-sm text-black
+               bg-white border border-gray-300 outline-none
+               focus:border-[#2b7068]
+    }
+
+    .footerBtn {
+        @apply bg-[#124e47] text-white px-4 py-2 rounded-md text-sm
+               hover:bg-[#2b7068] transition-colors whitespace-nowrap
+    }
+
+    .footerBottom {
+        @apply max-w-7xl mx-auto px-4 md:px-8 py-4
+               border-t border-white/20
+               flex flex-col sm:flex-row items-center justify-between gap-3
+               text-sm text-gray-300
+    }
+
+    .footerSocial {
+        @apply flex gap-4
+    }
+
+    .footerSocial a {
+        @apply hover:text-white transition-colors
+    }
+}
